@@ -1,0 +1,10 @@
+name = "overloadingAndTypeClasses"
+version = "0.1.0"
+defaultTargets = ["overloadingandtypeclasses"]
+
+[[lean_lib]]
+name = "OverloadingAndTypeClasses"
+
+[[lean_exe]]
+name = "overloadingandtypeclasses"
+root = "Main"
