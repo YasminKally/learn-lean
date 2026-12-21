@@ -1,0 +1,10 @@
+name = "monads"
+version = "0.1.0"
+defaultTargets = ["monads"]
+
+[[lean_lib]]
+name = "Monads"
+
+[[lean_exe]]
+name = "monads"
+root = "Main"
