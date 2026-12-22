@@ -1,0 +1,10 @@
+name = "functors"
+version = "0.1.0"
+defaultTargets = ["functors"]
+
+[[lean_lib]]
+name = "Functors"
+
+[[lean_exe]]
+name = "functors"
+root = "Main"
