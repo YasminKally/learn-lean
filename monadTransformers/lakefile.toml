@@ -1,0 +1,10 @@
+name = "monadTransformers"
+version = "0.1.0"
+defaultTargets = ["monadtransformers"]
+
+[[lean_lib]]
+name = "MonadTransformers"
+
+[[lean_exe]]
+name = "monadtransformers"
+root = "Main"
