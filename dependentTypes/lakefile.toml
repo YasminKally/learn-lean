@@ -1,0 +1,10 @@
+name = "dependentTypes"
+version = "0.1.0"
+defaultTargets = ["dependenttypes"]
+
+[[lean_lib]]
+name = "DependentTypes"
+
+[[lean_exe]]
+name = "dependenttypes"
+root = "Main"
